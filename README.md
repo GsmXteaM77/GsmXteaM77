@@ -1,10 +1,29 @@
 <div align="center">
 
-# 👾 Reverse Engineer
+```text
+██████╗ ███████╗██╗   ██╗███████╗██████╗ ███████╗███████╗
+██╔══██╗██╔════╝██║   ██║██╔════╝██╔══██╗██╔════╝██╔════╝
+██████╔╝█████╗  ██║   ██║█████╗  ██████╔╝███████╗█████╗
+██╔══██╗██╔══╝  ╚██╗ ██╔╝██╔══╝  ██╔══██╗╚════██║██╔══╝
+██║  ██║███████╗ ╚████╔╝ ███████╗██║  ██║███████║███████╗
+╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝
+```
+
+# 👾 CrackMe — Reverse Engineer
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Malware+Analyst;Vulnerability+Researcher;Binary+Exploitation;Low-Level+Systems+Hacker)](https://git.io/typing-svg)
 
 **`$ whoami` → someone who reads binaries like others read books.**
+
+```text
+        ╭────────────────────────────────────────────────╮
+        │   .-"""-.     ❯ Hallo, CrackMe                 │
+        │  / .===. \     ❯ Be Ethical Hacking            │
+        │  \/ 6 6 \/     ❯ Not a Criminal & Enjoy        │
+        │  ( \___/ )     ◆ GsmXteaM                      │
+        │___ooo___ooo___     ☆ Reverse_Engineering ☆     │
+        ╰────────────────────────────────────────────────╯
+```
 
 </div>
 
@@ -47,8 +66,25 @@ struct ReverseEngineer {
 - 🔍 Currently researching: **malware unpacking, packer analysis & evasive samples**
 - 🛠️ Building: **custom RE tooling, Frida scripts & automation for binary analysis**
 - 📚 Learning: **ARM64 reversing, kernel internals & firmware analysis**
+- 📱 Daily driver: **Termux** — fish shell, Starship prompt, and a terminal that changes its banner every session
 - 💬 Ask me about: `Ghidra`, `IDA Pro`, `Frida`, `x64dbg`, `malware triage`, `pwn`
 - ⚡ Fun fact: I can spend hours in a disassembler and call it relaxing.
+
+---
+
+## 🚀 Featured Project
+
+### 🦉 [morphshell-30-tema](https://github.com/GsmXteaM77/morphshell-30-tema)
+
+Tema Termux dengan **30 banner acak**, **30 motto bahasa Indonesia**, dan **37 efek animasi** TerminalTextEffects — semuanya dalam satu file `config.fish`. Setiap membuka Termux atau mengetik `clear`, tampilannya berubah: tema, motto, efek, info dinamis (salam, tanggal, baterai, storage, IP), sampai warna prompt Starship mengikuti tema.
+
+```bash
+git clone https://github.com/GsmXteaM77/morphshell-30-tema
+cd morphshell-30-tema
+bash install.sh
+```
+
+`Termux` `fish` `Starship` `tte` `Reverse_Engineering`
 
 ---
 
@@ -96,32 +132,6 @@ struct ReverseEngineer {
 
 ---
 
-## 🚀 Featured Projects
-
-> Ganti bagian ini dengan repo kamu yang sebenarnya. Ini template agar langsung terlihat profesional.
-
-### 🔥 [project-malware-analysis](https://github.com/GsmXteaM77/project-malware-analysis)
-> Deep-dive analysis of packed malware samples — unpacking, IOCs, and full behavior report.
->
-> `Ghidra` `x64dbg` `YARA` `Python`
-
-### 🛠️ [re-toolkit](https://github.com/GsmXteaM77/re-toolkit)
-> My personal reverse engineering toolkit — Frida scripts, Ghidra plugins, and automation helpers.
->
-> `Python` `Frida` `Ghidra`
-
-### 🧩 [binary-exploitation-lab](https://github.com/GsmXteaM77/binary-exploitation-lab)
-> Hands-on lab for binary exploitation — from stack overflows to modern heap attacks.
->
-> `C` `Assembly` `pwntools` `GDB`
-
-### 🔍 [unpacker-automation](https://github.com/GsmXteaM77/unpacker-automation)
-> Automated unpacker for common packers with behavioral logging and dump reconstruction.
->
-> `Python` `PE` `Frida`
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -151,22 +161,11 @@ struct ReverseEngineer {
 
 ---
 
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/GsmXteaM77"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/GsmXteaM77"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://YOUR_WEBSITE.com"><img src="https://img.shields.io/badge/Blog-00FF41?style=for-the-badge&logo=hashnode&logoColor=black" alt="Blog"/></a>
-</p>
-
----
-
 <div align="center">
 
 ```bash
-$ echo "Thanks for stopping by. The binary never lies."
-# > Thanks for stopping by. The binary never lies.
+$ echo "Jadilah peretas beretika, bukan penjahat. Nikmati prosesnya."
+# > Jadilah peretas beretika, bukan penjahat. Nikmati prosesnya.
 ```
 
 **`/* Reverse it. Understand it. Break it. Fix it. */`**
