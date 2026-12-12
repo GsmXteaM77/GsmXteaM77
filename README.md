@@ -95,9 +95,9 @@ bash install.sh
 [![IDA Pro](https://img.shields.io/badge/IDA_Pro-000000?style=for-the-badge&logo=hexo&logoColor=white)](https://hex-rays.com/ida-pro/)
 [![Binary Ninja](https://img.shields.io/badge/Binary_Ninja-00C7B7?style=for-the-badge&logo=binance&logoColor=white)](https://binary.ninja/)
 [![Radare2](https://img.shields.io/badge/Radare2-000000?style=for-the-badge&logo=gnu&logoColor=white)](https://github.com/radareorg/radare2)
-[![Cutter](https://img.shields.io/badge/Cutter-1E90FF?style=for-the-badge&logo=cut&logoColor=white)](https://github.com/rizinorg/cutter)
-[![x64dbg](https://img.shields.io/badge/x64dbg-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/x64dbg/x64dbg)
-[![WinDbg](https://img.shields.io/badge/WinDbg-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/windows-hardware/drivers/debugger/)
+[![Cutter](https://img.shields.io/badge/Cutter-1E90FF?style=for-the-badge)](https://github.com/rizinorg/cutter)
+[![x64dbg](https://img.shields.io/badge/x64dbg-FF6B35?style=for-the-badge)](https://github.com/x64dbg/x64dbg)
+[![WinDbg](https://img.shields.io/badge/WinDbg-0078D4?style=for-the-badge)](https://learn.microsoft.com/windows-hardware/drivers/debugger/)
 [![Frida](https://img.shields.io/badge/Frida-00E5FF?style=for-the-badge&logo=android&logoColor=black)](https://github.com/frida/frida)
 
 ### 💻 Languages
@@ -112,10 +112,10 @@ bash install.sh
 [![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://github.com/wireshark/wireshark)
 [![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
 [![Volatility](https://img.shields.io/badge/Volatility-000000?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/volatilityfoundation/volatility3)
-[![YARA](https://img.shields.io/badge/YARA-00FF41?style=for-the-badge&logo=yara&logoColor=black)](https://github.com/VirusTotal/yara)
+[![YARA](https://img.shields.io/badge/YARA-00FF41?style=for-the-badge)](https://github.com/VirusTotal/yara)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/torvalds/linux)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](https://www.microsoft.com/windows)
 
 ---
 
