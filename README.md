@@ -86,6 +86,13 @@ bash install.sh
 
 `Termux` `fish` `Starship` `tte` `Reverse_Engineering`
 
+
+### 🔓 [root-devices](https://github.com/GsmXteaM77/root-devices)
+
+Kurasi alat **root Android** dalam bahasa Indonesia: Magisk, KernelSU, APatch, LSPosed, ZygiskNext, TrickyStore, plus alat reverse engineering aplikasi dan checklist sebelum root.
+
+`Magisk` `KernelSU` `APatch` `LSPosed` `Root`
+
 ---
 
 ## 🛠️ Arsenal — Tools & Technologies
