@@ -144,11 +144,6 @@ bash install.sh
 
 </div>
 
-<div align="center">
-
-[![[Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=GsmXteaM77&theme=github-dark&hide_border=true&bg_color=0d1117&color=00FF41&line=00FF41&point=00FF41)](https://github.com/GsmXteaM77)
-
-</div>
 
 ---
 
