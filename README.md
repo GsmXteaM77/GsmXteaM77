@@ -11,7 +11,7 @@
 
 # 👾 GSMXTEAM — Reverse Engineer
 
-[![[Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Malware+Analyst;Vulnerability+Researcher;Binary+Exploitation;Low-Level+Systems+Hacker)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Malware+Analyst;Vulnerability+Researcher;Binary+Exploitation;Low-Level+Systems+Hacker)](https://git.io/typing-svg)
 
 **`$ whoami` → someone who reads binaries like others read books.**
 
@@ -136,11 +136,11 @@ bash install.sh
 
 <div align="center">
 
-[![[GitHub Stats](https://github-readme-stats.vercel.app/api?username=GsmXteaM77&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&count_private=true)](https://github.com/GsmXteaM77)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GsmXteaM77&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&count_private=true)](https://github.com/GsmXteaM77)
 
-[![[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GsmXteaM77&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9)](https://github.com/GsmXteaM77?tab=repositories)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GsmXteaM77&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9)](https://github.com/GsmXteaM77?tab=repositories)
 
-[![[GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GsmXteaM77&theme=dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41)](https://github.com/GsmXteaM77)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GsmXteaM77&theme=dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41)](https://github.com/GsmXteaM77)
 
 </div>
 
