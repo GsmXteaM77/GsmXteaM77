@@ -132,6 +132,38 @@ bash install.sh
 
 ---
 
+
+## 📱 Reverse Engineering Aplikasi Android
+
+Selain binary desktop, saya juga membedah **aplikasi Android** — membuka APK, membaca smali dan Java hasil decompile, mem-patch logika aplikasi, sampai menganalisis trafik jaringannya. Semua untuk belajar dan pengujian keamanan yang etis.
+
+| Alat | Kegunaan |
+| :--- | :--- |
+| 🗂️ **[MT Manager](https://mt2.cn)** | Editor APK langsung di HP: jelajah isi APK, edit smali, arsc, dan tanda tangan aplikasi |
+| 🔨 **[Apktool](https://github.com/iBotPeaches/Apktool)** | Decode & rebuild APK, bongkar resource dan smali |
+| ☕ **[JADX](https://github.com/skylot/jadx)** | Decompile DEX ke Java agar logika aplikasi terbaca |
+| 🧰 **[APKEditor](https://github.com/REAndroid/APKEditor)** | Gabung split APK, refactor, dan edit APK dari command line |
+| 🪝 **[Frida](https://github.com/frida/frida)** | Hooking runtime: intip dan ubah perilaku aplikasi saat berjalan |
+| 💉 **[objection](https://github.com/sensepost/objection)** | Eksplorasi aplikasi mobile di atas Frida, bypass SSL pinning & root detection |
+| 🌐 **[mitmproxy](https://github.com/mitmproxy/mitmproxy)** | Sadap dan analisis trafik HTTPS aplikasi |
+| 🎭 **[Magisk](https://github.com/topjohnwu/Magisk)** | Root systemless untuk lingkungan pengujian |
+| 🧩 **[LSPosed](https://github.com/LSPosed/LSPosed)** | Framework hooking modul Xposed di Android modern |
+| 🐚 **[Termux](https://github.com/termux/termux-app)** | Terminal Linux di HP untuk scripting dan otomasi analisis |
+
+[![MT Manager](https://img.shields.io/badge/MT_Manager-FF8C00?style=for-the-badge&logo=android&logoColor=white)](https://mt2.cn)
+[![Apktool](https://img.shields.io/badge/Apktool-3DDC84?style=for-the-badge&logo=android&logoColor=black)](https://github.com/iBotPeaches/Apktool)
+[![JADX](https://img.shields.io/badge/JADX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/skylot/jadx)
+[![APKEditor](https://img.shields.io/badge/APKEditor-607D8B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/REAndroid/APKEditor)
+[![objection](https://img.shields.io/badge/objection-FF3131?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/sensepost/objection)
+[![mitmproxy](https://img.shields.io/badge/mitmproxy-000000?style=for-the-badge&logo=python&logoColor=white)](https://github.com/mitmproxy/mitmproxy)
+[![Magisk](https://img.shields.io/badge/Magisk-00B39B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/topjohnwu/Magisk)
+[![LSPosed](https://img.shields.io/badge/LSPosed-2196F3?style=for-the-badge&logo=android&logoColor=white)](https://github.com/LSPosed/LSPosed)
+[![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/termux/termux-app)
+
+> 🦉 *Bongkar untuk memahami, bukan untuk merusak. Be ethical hacking, not a criminal.*
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
