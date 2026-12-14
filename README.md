@@ -95,7 +95,7 @@ Kurasi alat **root Android** dalam bahasa Indonesia: Magisk, KernelSU, APatch, L
 
 ### 👾 [KernelSU Samsung](https://github.com/GsmXteaM77/KernelSU)
 
-Port **KernelSU** terbaru ke fork Samsung dengan dukungan **RKP/KDP/DEFEX** dipertahankan. Rilis **[samsung-v2.6](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.6)**: Manager 32794, ksud, ksuinit, dan **9 varian LKM** (android12-5.10 s/d android17-6.18) dalam satu paket universal, teruji late-load di **SM-X115** lewat DirtyFrag.
+Port **KernelSU** terbaru ke fork Samsung dengan dukungan **RKP/KDP/DEFEX** dipertahankan. Rilis **[samsung-v2.7](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.7)**: Manager 32796, ksud, ksuinit, dan **9 varian LKM** (android12-5.10 s/d android17-6.18) dalam satu paket universal, teruji late-load di **SM-X115** lewat DirtyFrag.
 
 `KernelSU` `Samsung` `RKP` `KDP` `DEFEX` `LKM`
 
