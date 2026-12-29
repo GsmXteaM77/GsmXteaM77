@@ -61,6 +61,72 @@ Reverse engineer dari Indonesia. Fokus membedah Android dari dalam: APK, DEX/Sma
 **Bahasa** — Python · C/C++ · Rust · Shell/fish · Smali · Assembly (ARM64/x86_64)
 **Analisis** — Wireshark · mitmproxy · Burp Suite · YARA · Volatility · Linux
 
+
+---
+
+## 🧰 Reverse Engineering Tools
+
+Klik nama tool untuk menuju halaman resmi / repo-nya. 👇
+
+<details open>
+<summary><b>🖥️ PC / Desktop</b> — debugger, disassembler & analisis binary</summary>
+
+| Tool | Kegunaan |
+| :--- | :--- |
+| **[x64dbg](https://x64dbg.com/)** | Debugger open-source Windows x86/x64 |
+| **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** | Disassembler & decompiler multi-arsitektur |
+| **[IDA Pro](https://hex-rays.com/ida-pro/)** | Disassembler/decompiler profesional |
+| **[Binary Ninja](https://binary.ninja/)** | Platform analisis binary modern |
+| **[Cutter](https://cutter.re/)** | GUI RE berbasis Rizin |
+| **[radare2](https://rada.re/)** | Framework RE command-line |
+| **[WinDbg](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)** | Debugger Windows & kernel resmi Microsoft |
+| **[ImHex](https://github.com/WerWolv/ImHex)** | Hex editor untuk reverse engineer |
+| **[Detect It Easy](https://github.com/horsicq/Detect-It-Easy)** | Identifikasi packer, compiler & format file |
+| **[PE-bear](https://github.com/hasherezade/pe-bear)** | Analisis struktur PE |
+| **[Wireshark](https://www.wireshark.org/)** | Analisis paket & protokol jaringan |
+| **[Burp Suite](https://portswigger.net/burp)** | Proxy & pengujian keamanan web |
+| **[mitmproxy](https://mitmproxy.org/)** | Proxy intersepsi HTTPS interaktif |
+| **[YARA](https://github.com/VirusTotal/yara)** | Aturan deteksi malware |
+| **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** | Forensik memori |
+
+</details>
+
+<details open>
+<summary><b>📱 Mobile / Android</b> — bedah APK langsung & dari PC</summary>
+
+| Tool | Kegunaan |
+| :--- | :--- |
+| **[MT Manager](https://mt2.cn/)** | Editor APK langsung di HP: smali, arsc, tanda tangan |
+| **[NP Manager](https://github.com/githubXiaowangzi/NP-Manager)** | Editor APK/DEX/Smali di HP |
+| **[Apktool](https://github.com/iBotPeaches/Apktool)** | Decode & rebuild APK, resource dan smali |
+| **[JADX](https://github.com/skylot/jadx)** | Decompile DEX ke Java |
+| **[APKEditor](https://github.com/REAndroid/APKEditor)** | Gabung split APK & edit APK via CLI |
+| **[Frida](https://frida.re/)** | Instrumentasi dinamis & hooking runtime |
+| **[objection](https://github.com/sensepost/objection)** | Eksplorasi aplikasi mobile di atas Frida |
+| **[Reqable](https://reqable.com/)** | Tangkap & analisis trafik HTTP(S) |
+| **[ProxyPin](https://github.com/wanghongenpin/proxypin)** | Proxy tangkap paket open-source |
+| **[Termux](https://github.com/termux/termux-app)** | Terminal Linux di Android |
+| **[Shizuku](https://github.com/RikkaApps/Shizuku)** | Akses API sistem tanpa root penuh |
+| **[adb](https://developer.android.com/tools/adb)** | Android Debug Bridge resmi |
+
+</details>
+
+<details open>
+<summary><b>🧩 Module & Root Manager</b> — root, hooking & modul</summary>
+
+| Tool | Kegunaan |
+| :--- | :--- |
+| **[KernelSU](https://github.com/tiann/KernelSU)** | Root berbasis kernel + Manager · fork Samsung saya di Featured Projects |
+| **[Magisk](https://github.com/topjohnwu/Magisk)** | Root systemless + modul |
+| **[APatch](https://github.com/bmax121/APatch)** | Root berbasis KernelPatch |
+| **[LSPosed](https://github.com/LSPosed/LSPosed)** | Framework modul Xposed di Android modern |
+| **[ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)** | Implementasi Zygisk mandiri |
+| **[TrickyStore](https://github.com/5ec1cff/TrickyStore)** | Keybox & attestation |
+| **[Hide My App List](https://github.com/Dr-TSNG/Hide-My-Applist)** | Sembunyikan daftar aplikasi dari app tertentu |
+| **[HMA-OSS](https://github.com/frknkrc44/HMA-OSS)** | Fork open-source Hide My App List |
+
+</details>
+
 ---
 
 ## 📊 Stats
