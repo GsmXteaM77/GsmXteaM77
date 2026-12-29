@@ -27,13 +27,11 @@
 
 Reverse engineer dari Indonesia. Fokus membedah Android dari dalam: APK, DEX/Smali, kernel, dan root tooling — lalu mengubah hasil bedah jadi alat yang bisa dipakai orang lain, berbahasa Indonesia.
 
-```c
-struct GsmXteaM {
-    char *focus[] = { "Android RE", "KernelSU Samsung", "APK modding", "Termux tooling" };
-    char *device  = "Samsung Galaxy Tab A9 4G (SM-X115) · Android 16 · kernel 6.12";
-    char *motto   = "Every binary tells a story. I just read it in assembly.";
-};
-```
+<div align="center">
+
+<img src="assets/terminal.svg" alt="GsmXteaM terminal — struct GsmXteaM" width="880"/>
+
+</div>
 
 - 🔬 Sedang menggarap: KernelSU untuk Samsung, patcher bytecode, dan alat debloat Android
 - 🛠️ Membangun: script Python/Termux, modul KernelSU/Magisk/LSPosed, APK berbahasa Indonesia
