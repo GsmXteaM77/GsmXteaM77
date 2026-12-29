@@ -1,17 +1,8 @@
 <div align="center">
 
-```text
- ██████╗ ███████╗███╗   ███╗██╗  ██╗████████╗███████╗ █████╗ ███╗   ███╗
-██╔════╝ ██╔════╝████╗ ████║╚██╗██╔╝╚══██╔══╝██╔════╝██╔══██╗████╗ ████║
-██║  ███╗███████╗██╔████╔██║ ╚███╔╝    ██║   █████╗  ███████║██╔████╔██║
-██║   ██║╚════██║██║╚██╔╝██║ ██╔██╗    ██║   ██╔══╝  ██╔══██║██║╚██╔╝██║
-╚██████╔╝███████║██║ ╚═╝ ██║██╔╝ ██╗   ██║   ███████╗██║  ██║██║ ╚═╝ ██║
- ╚═════╝ ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00FF41&height=180&section=header&text=GsmXteaM&fontSize=60&fontColor=00FF41&fontAlignY=35&desc=Reverse%20Engineering%20%7C%20Android%20%7C%20Kernel&descAlignY=58&descSize=18" alt="GsmXteaM — Reverse Engineering"/>
 
-# 👾 GsmXteaM — Reverse Engineer
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=620&lines=Android+Reverse+Engineering;Kernel+%26+Root+Tooling;APK+Modding+%26+Localization;Malware+Analysis;Low-Level+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=620&lines=Android+Reverse+Engineering;Kernel+%26+Root+Tooling;APK+Modding+%26+Localization;Malware+Analysis;Low-Level+Systems)](https://github.com/GsmXteaM77)
 
 **`$ whoami` → someone who reads binaries like others read books.**
 
@@ -23,8 +14,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/GsmXteaM77?tab=followers"><img src="https://img.shields.io/github/followers/GsmXteaM77?label=Followers&style=flat&color=00FF41" alt="Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=GsmXteaM77&label=Profile%20views&color=00FF41&style=flat" alt="Profile views"/>
+  <a href="https://github.com/GsmXteaM77?tab=followers"><img src="https://img.shields.io/github/followers/GsmXteaM77?label=Followers&style=for-the-badge&color=00FF41&logo=github&logoColor=black" alt="Followers"/></a>
+  <a href="https://github.com/GsmXteaM77?tab=repositories"><img src="https://img.shields.io/github/stars/GsmXteaM77?label=Stars&style=for-the-badge&color=00FF41&logo=github&logoColor=black" alt="Stars"/></a>
+  <img src="https://komarev.com/ghpvc/?username=GsmXteaM77&label=Profile%20views&color=00FF41&style=for-the-badge" alt="Profile views"/>
 </p>
 
 </div>
@@ -52,40 +44,15 @@ struct GsmXteaM {
 
 ## 🚀 Featured Projects
 
-### 👾 [KernelSU Samsung](https://github.com/GsmXteaM77/KernelSU)
-Port KernelSU terbaru ke fork Samsung dengan keamanan **RKP / KDP / DEFEX** tetap dipertahankan. Rilis **[samsung-v2.14](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.14)**: Manager, `ksud`, `ksuinit`, dan **9 varian LKM** (android12-5.10 s/d android17-6.18) dalam satu paket universal, plus **Smart Module Banner**. Teruji late-load di SM-X115 lewat DirtyFrag.
-
-`KernelSU` `Samsung` `RKP` `KDP` `DEFEX` `LKM`
-
-### 🧹 [Android-Debloater](https://github.com/GsmXteaM77/Android-Debloater)
-Matikan bloatware bawaan dengan aman dan bisa dikembalikan. **2.311 aplikasi** terdaftar multi-brand (SAFE / CAUTION / BLOCKED), root + Shizuku dalam satu script Termux, restore lengkap, preset, dan deteksi brand/ROM/region otomatis.
-
-`Python` `Termux` `Shizuku` `Root` `Debloat`
-
-### 🪽 [HermesPatch](https://github.com/GsmXteaM77/HermesPatch)
-Patcher Hermes bytecode React Native (`index.android.bundle`) untuk Termux: database 289 keyword, verifikasi re-disassemble setiap patch, file asli tidak pernah ditimpa, laporan JSON + HTML. Rilis final **v4.3**, ID/EN.
-
-`Python` `React Native` `Hermes` `Bytecode`
-
-### 🦋 [FlutterPatch](https://github.com/GsmXteaM77/FlutterPatch)
-Patch boolean Dart AOT Flutter berbasis blutter dengan **11 model deteksi**. **v2.0.0**.
-
-`Python` `Flutter` `Dart AOT` `blutter`
-
-### ▶️ [YouTube-GsmXteaM](https://github.com/GsmXteaM77/YouTube-GsmXteaM)
-Build modul KernelSU/Magisk dan APK non-root YouTube oleh GsmXteaM.
-
-`KernelSU` `Magisk` `APK`
-
-### 🦉 [morphshell-30-tema](https://github.com/GsmXteaM77/morphshell-30-tema)
-Tema Termux dengan **30 banner acak**, **30 motto bahasa Indonesia**, dan **37 efek animasi** dalam satu `config.fish` — tampilan berubah setiap Termux dibuka atau `clear` diketik.
-
-`Termux` `fish` `Starship` `tte`
-
-### 🔓 [root-devices](https://github.com/GsmXteaM77/root-devices)
-Kurasi alat root Android berbahasa Indonesia: Magisk, KernelSU, APatch, LSPosed, ZygiskNext, TrickyStore, plus alat reverse engineering dan checklist sebelum root.
-
-`Magisk` `KernelSU` `APatch` `LSPosed`
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 👾 **[KernelSU Samsung](https://github.com/GsmXteaM77/KernelSU)** | Port KernelSU terbaru ke fork Samsung, keamanan **RKP / KDP / DEFEX** dipertahankan. Rilis **[samsung-v2.14](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.14)**: Manager, `ksud`, `ksuinit`, **9 varian LKM** (android12-5.10 s/d android17-6.18), **Smart Module Banner**. Teruji late-load di SM-X115 lewat DirtyFrag. | `KernelSU` `Samsung` `LKM` |
+| 🧹 **[Android-Debloater](https://github.com/GsmXteaM77/Android-Debloater)** | Matikan bloatware bawaan dengan aman dan bisa dikembalikan. **2.311 aplikasi** multi-brand (SAFE / CAUTION / BLOCKED), root + Shizuku dalam satu script Termux, restore lengkap, preset, deteksi brand/ROM/region otomatis. | `Python` `Termux` `Shizuku` |
+| 🪽 **[HermesPatch](https://github.com/GsmXteaM77/HermesPatch)** | Patcher Hermes bytecode React Native (`index.android.bundle`) untuk Termux: database 289 keyword, verifikasi re-disassemble setiap patch, file asli tidak pernah ditimpa, laporan JSON + HTML. Rilis final **v4.3**, ID/EN. | `Python` `Hermes` `Bytecode` |
+| 🦋 **[FlutterPatch](https://github.com/GsmXteaM77/FlutterPatch)** | Patch boolean Dart AOT Flutter berbasis blutter dengan **11 model deteksi**. **v2.0.0**. | `Python` `Flutter` `Dart AOT` |
+| ▶️ **[YouTube-GsmXteaM](https://github.com/GsmXteaM77/YouTube-GsmXteaM)** | Build modul KernelSU/Magisk dan APK non-root YouTube oleh GsmXteaM. | `KernelSU` `Magisk` `APK` |
+| 🦉 **[morphshell-30-tema](https://github.com/GsmXteaM77/morphshell-30-tema)** | Tema Termux: **30 banner acak**, **30 motto bahasa Indonesia**, **37 efek animasi** dalam satu `config.fish`. | `Termux` `fish` `Starship` |
+| 🔓 **[root-devices](https://github.com/GsmXteaM77/root-devices)** | Kurasi alat root Android berbahasa Indonesia: Magisk, KernelSU, APatch, LSPosed, ZygiskNext, TrickyStore, checklist sebelum root. | `Magisk` `KernelSU` `LSPosed` |
 
 ---
 
@@ -102,8 +69,7 @@ Kurasi alat root Android berbahasa Indonesia: Magisk, KernelSU, APatch, LSPosed,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GsmXteaM77&show_icons=true&theme=tokyonight&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GsmXteaM77&layout=compact&theme=tokyonight&hide_border=true&title_color=00FF41&text_color=c9d1d9&bg_color=0d1117" alt="Top languages"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=GsmXteaM77&theme=dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub streak"/>
 
 </div>
 
@@ -112,5 +78,7 @@ Kurasi alat root Android berbahasa Indonesia: Magisk, KernelSU, APatch, LSPosed,
 <div align="center">
 
 **Be ethical. Not a criminal. Enjoy.** 👾
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0d1117&height=100&section=footer" alt="footer"/>
 
 </div>
